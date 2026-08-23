@@ -1,0 +1,24 @@
+/build/
+/cmake-build-*/
+/out/
+/.idea/
+/.vs/
+/.vscode/
+/CMakeUserPresets.json
+*.user
+*.autosave
+*.obj
+*.o
+*.a
+*.dll
+*.exe
+!assets/**
+Thumbs.db
+.DS_Store
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+*.rc.cache
+ moc_*.cpp
+ qrc_*.cpp
+ui_*.h

@@ -1,0 +1,347 @@
+/* CodeL dark theme — tokens are substituted by ThemeManager. */
+
+QMainWindow,
+QDialog {
+    background-color: {{bg}};
+    color: {{text}};
+}
+
+QWidget {
+    color: {{text}};
+    font-family: "Segoe UI", "Inter", "Helvetica Neue", sans-serif;
+    font-size: 13px;
+}
+
+QMenuBar {
+    background-color: {{bg}};
+    color: {{text}};
+    border: none;
+    padding: 4px 8px;
+    spacing: 4px;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+QMenuBar::item:selected,
+QMenuBar::item:pressed {
+    background-color: {{elevated}};
+    color: {{text}};
+}
+
+QMenu {
+    background-color: {{elevated}};
+    color: {{text}};
+    border: 1px solid {{border}};
+    border-radius: 8px;
+    padding: 6px;
+}
+
+QMenu::item {
+    padding: 7px 28px 7px 12px;
+    border-radius: 5px;
+}
+
+QMenu::item:selected {
+    background-color: {{accentMuted}};
+    color: {{text}};
+}
+
+QMenu::item:disabled {
+    color: {{textSecondary}};
+}
+
+QMenu::separator {
+    height: 1px;
+    background: {{border}};
+    margin: 5px 8px;
+}
+
+QToolBar {
+    background-color: {{bg}};
+    border: none;
+    border-bottom: 1px solid {{border}};
+    spacing: 6px;
+    padding: 6px 10px;
+}
+
+QToolButton {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    padding: 6px 8px;
+    color: {{text}};
+}
+
+QToolButton:hover {
+    background-color: {{elevated}};
+    border-color: {{border}};
+}
+
+QToolButton:pressed {
+    background-color: {{accentMuted}};
+}
+
+QSplitter::handle {
+    background-color: {{border}};
+    width: 1px;
+    height: 1px;
+}
+
+QSplitter::handle:hover {
+    background-color: {{accent}};
+}
+
+QTreeView {
+    background-color: {{sidebar}};
+    color: {{text}};
+    border: none;
+    outline: none;
+    padding: 4px 0;
+    alternate-background-color: {{sidebar}};
+}
+
+QTreeView::item {
+    padding: 5px 8px;
+    border-radius: 5px;
+    margin: 1px 8px;
+}
+
+QTreeView::item:hover {
+    background-color: {{elevated}};
+}
+
+QTreeView::item:selected {
+    background-color: {{accentMuted}};
+    color: {{text}};
+}
+
+QTreeView::branch {
+    background: {{sidebar}};
+}
+
+QHeaderView::section {
+    background-color: {{sidebar}};
+    color: {{textSecondary}};
+    border: none;
+    padding: 6px 8px;
+}
+
+QTabWidget::pane {
+    border: none;
+    background-color: {{editor}};
+}
+
+QTabBar {
+    background-color: {{bg}};
+    qproperty-drawBase: 0;
+}
+
+QTabBar::tab {
+    background-color: {{bg}};
+    color: {{textSecondary}};
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 8px 16px;
+    min-width: 80px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    color: {{text}};
+    background-color: {{editor}};
+    border-bottom: 2px solid {{accent}};
+}
+
+QTabBar::tab:hover:!selected {
+    color: {{text}};
+    background-color: {{elevated}};
+}
+
+QTabBar::close-button {
+    margin: 2px;
+}
+
+QPlainTextEdit,
+QTextEdit {
+    background-color: {{editor}};
+    color: {{text}};
+    border: none;
+    selection-background-color: {{selection}};
+    selection-color: {{text}};
+}
+
+QScrollBar:vertical {
+    background: transparent;
+    width: 10px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical {
+    background: {{scrollbar}};
+    min-height: 32px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: {{scrollbarHover}};
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical,
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical {
+    background: none;
+    height: 0;
+    border: none;
+}
+
+QScrollBar:horizontal {
+    background: transparent;
+    height: 10px;
+    margin: 2px;
+}
+
+QScrollBar::handle:horizontal {
+    background: {{scrollbar}};
+    min-width: 32px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: {{scrollbarHover}};
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal,
+QScrollBar::add-page:horizontal,
+QScrollBar::sub-page:horizontal {
+    background: none;
+    width: 0;
+    border: none;
+}
+
+QLineEdit {
+    background-color: {{inputBg}};
+    color: {{text}};
+    border: 1px solid {{border}};
+    border-radius: 7px;
+    padding: 6px 10px;
+    selection-background-color: {{selection}};
+}
+
+QLineEdit:focus {
+    border: 1px solid {{accent}};
+}
+
+QPushButton {
+    background-color: {{elevated}};
+    color: {{text}};
+    border: 1px solid {{border}};
+    border-radius: 8px;
+    padding: 8px 16px;
+    min-width: 88px;
+}
+
+QPushButton:hover {
+    background-color: {{inputBg}};
+    border-color: {{accent}};
+}
+
+QPushButton:pressed {
+    background-color: {{accentMuted}};
+}
+
+QPushButton:disabled {
+    color: {{textSecondary}};
+}
+
+QPushButton[primary="true"] {
+    background-color: {{accent}};
+    color: #FFFFFF;
+    border: 1px solid {{accent}};
+}
+
+QPushButton[primary="true"]:hover {
+    background-color: {{accentHover}};
+    border-color: {{accentHover}};
+}
+
+QLabel {
+    background: transparent;
+    color: {{text}};
+}
+
+QStatusBar,
+#EditorStatusBar {
+    background-color: {{bg}};
+    color: {{textSecondary}};
+    border-top: 1px solid {{border}};
+}
+
+QListWidget {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+QListWidget::item {
+    padding: 8px 12px;
+    border-radius: 7px;
+    color: {{text}};
+}
+
+QListWidget::item:hover {
+    background-color: {{elevated}};
+}
+
+QListWidget::item:selected {
+    background-color: {{accentMuted}};
+    color: {{text}};
+}
+
+QMessageBox {
+    background-color: {{elevated}};
+}
+
+QMessageBox QLabel {
+    color: {{text}};
+}
+
+QToolTip {
+    background-color: {{elevated}};
+    color: {{text}};
+    border: 1px solid {{border}};
+    padding: 5px 8px;
+}
+
+#WelcomePage {
+    background-color: {{bg}};
+}
+
+#FileExplorer {
+    background-color: {{sidebar}};
+    border-right: 1px solid {{border}};
+}
+
+#ExplorerTitle {
+    color: {{textSecondary}};
+}
+
+#FindReplaceBar {
+    background-color: {{elevated}};
+    border-bottom: 1px solid {{border}};
+}
+
+#EditorStatusBar {
+    background-color: {{bg}};
+    color: {{textSecondary}};
+    border-top: 1px solid {{border}};
+}
+
+#AboutDialog {
+    background-color: {{bg}};
+}
